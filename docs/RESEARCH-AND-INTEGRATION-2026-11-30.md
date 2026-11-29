@@ -22,7 +22,7 @@
 ## Archaeological registry
 File: `data/place-registry.v1.json`
 
-The inventory now contains **27 bilingual archaeological / museum / cultural records**, including:
+The inventory now contains **39 bilingual archaeological / museum / cultural records**, including:
 - East Bank: Luxor Temple, Karnak complex, Avenue of Sphinxes, Luxor Museum, Mummification Museum, Mut and Khonsu precinct temples.
 - West Bank: Valley of the Kings and Queens, Deir al-Bahari / Hatshepsut, Medinet Habu, Ramesseum, Colossi of Memnon, Deir el-Medina, named tombs KV9, KV17, KV62, TT52, TT416, TT417, TT159, TT286, and the Khokha tomb records.
 - Extended excursions: Dendera, Esna, Temple of Tod, and Tombs of al-Moalla.
@@ -36,7 +36,7 @@ The inventory is deliberately not described as exhaustive. Further individual to
 - TT52, TT416, TT417: https://sis.gov.eg/en/media-center/news/luxor-restores-three-ancient-tombs-to-boost-tourism/
 - TT159, TT286: https://egymonuments.gov.eg/en/news/the-completion-of-conservation-and-training-activities-in-dra-abu-el-naga-in-collaboration-with-the-arce/
 - Mut / Khonsu precinct temples: https://egymonuments.gov.eg/archaeological-sites/karnak
-- Temple of Tod and Tombs of al-Moalla: Ministry ticket schedule PDF (published November 2024): https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf
+- Temple of Tod, Tombs of al-Moalla, TT100, TT96, TT56, TT31, TT279, al-Asasif, al-Khokha, Roy and Shuroy, Qurnet Murai, Temple of Seti I, Temple of Isis and Temple of Merenptah: Ministry ticket schedule PDF (published November 2024): https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf
 
 Every registry record retains `accessStatus: NOT_VERIFIED`. In particular, the 12 April 2026 government report described TT416 and TT417 as being prepared for public opening, not as confirmed open now.
 
@@ -52,18 +52,18 @@ Official hotline source: https://www.experienceegypt.eg/en/usefulinfo
 Additional Police 122 source: https://www.experienceegypt.eg/files/Egypt%20Tourism%20Guide-Eng.pdf
 
 ## Legacy price and opening-hours refresh
-The four legacy records were rechecked against Ministry pages on 2026-11-30 and their displayed values were updated:
+Seven ticket records were rechecked against Ministry pages / the official ticket portal on 2026-11-30 and their displayed values were updated:
 - Luxor Temple: 07:00–20:00; foreign adult/student EGP 500/250; Egyptian adult/student EGP 40/20.
 - Karnak: 06:00–17:00; foreign adult/student EGP 600/300; Egyptian adult/student EGP 40/20.
 - Valley of the Kings: 06:00–17:00; foreign adult/student EGP 750/375; Egyptian adult/student EGP 60/30.
-- Deir al-Bahari: 06:00–17:00; foreign adult/student EGP 360/180; Egyptian adult/student EGP 40/20.
+- Deir al-Bahari: 06:00–17:00; foreign adult/student EGP 360/180; Egyptian adult/student EGP 40/20.\n- Temple of Mut at Karnak: 06:00–17:00; foreign adult/student EGP 200/100; Egyptian adult/student EGP 10/5 (separate ticket from the main Karnak ticket).\n- Luxor Museum: EGP 400/200 foreign and EGP 30/10 Egyptian; seasonal morning/evening sessions as listed on the official ticket portal.\n- Mummification Museum: EGP 220/110 foreign and EGP 20/5 Egyptian; seasonal morning/evening sessions as listed on the official ticket portal.
 
 These are the values displayed on the Ministry's pages when checked, not a guarantee that the ticket office will never change them. The visitor should still check the official source before payment.
 Sources:
 - https://egymonuments.gov.eg/en/monuments/luxor-temple
 - https://egymonuments.gov.eg/archaeological-sites/karnak
 - https://egymonuments.gov.eg/archaeological-sites/valley-of-the-kings
-- https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/
+- https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/\n- https://egymonuments.gov.eg/archaeological-sites/karnak (Mut Temple separate ticket)\n- https://egymonuments.com/en/locations/details/LuxorMuseum\n- https://egymonuments.com/en/locations/details/MummificationMuseumLuxor
 
 ## Application integration
 - Added `lib/registry.ts` to expose typed bilingual place, service and emergency datasets.
