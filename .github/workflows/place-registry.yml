@@ -6,8 +6,10 @@ on:
     paths:
       - 'data/place-registry.v1.json'
       - 'data/visitor-support.v1.json'
+      - 'data/rest-stops.v1.json'
       - 'scripts/verify-place-registry.mjs'
       - 'scripts/verify-visitor-support.mjs'
+      - 'scripts/verify-rest-stops.mjs'
       - 'package.json'
       - 'package-lock.json'
       - '.github/workflows/place-registry.yml'
@@ -46,3 +48,5 @@ jobs:
         run: npm run verify:places
       - name: Validate visitor support
         run: npm run verify:support
+      - name: Validate public rest spaces
+        run: npm run verify:rest
