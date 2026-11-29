@@ -14,7 +14,7 @@ function validHttps(value) {
   try { const u = new URL(value); return u.protocol === 'https:'; } catch { return false; }
 }
 function validDate(value) {
-  if (typeof value !== 'string' || !/^\d{4}-\\d{2}-\\d{2}$/.test(value)) return false;
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const d = new Date(value);
   return Number.isFinite(d.getTime()) && d.toISOString().slice(0,10) === value && d.getTime() <= Date.now();
 }
