@@ -1,1 +1,21 @@
-import Link from 'next/link'; const numbers=[['122','شرطة النجدة / Police','للطوارئ الأمنية.'],['123','الإسعاف / Ambulance','للحالات الطبية الطارئة.'],['180','المطافئ / Fire','لحرائق وحالات الإنقاذ المرتبطة بالحريق.'],['126','شرطة السياحة / Tourism Police','للدعم المرتبط بالسائحين.'],['19654','وزارة السياحة والآثار / Tourism Hotline','للاستفسارات والشكاوى السياحية.']]; export default function Emergency(){return <main className="wrap page"><div className="eyebrow">EMERGENCY / طوارئ</div><h1>لو حصلت مشكلة الآن</h1><p className="sub">في الخطر الفوري استخدم رقم الطوارئ المناسب مباشرة. LUXOR PHARAOH DAY ليست جهة طوارئ ولا تحل محل الجهات المختصة.</p><div className="grid emergency-grid">{numbers.map(([number,title,desc])=><div className="card emergency-card" key={number}><span className="tag">OFFICIAL CONTACT</span><h2>{number}</h2><h3>{title}</h3><p>{desc}</p><a className="btn" href={`tel:${number}`}>اتصال / Call</a></div>)}</div><section className="section"><h2>عند الاتصال</h2><div className="list"><div>اذكر موقعك أو أقرب علامة واضحة.</div><div>اشرح ما حدث باختصار وعدد الأشخاص المتأثرين.</div><div>اتبع تعليمات الجهة المختصة.</div><div>إذا لم تكن الحالة طارئة، استخدم مسار الدعم أو الشكوى المناسب.</div></div></section><section className="section"><h2>مصدر الأرقام</h2><p className="sub">الأرقام الأساسية مطابقة لمصادر حكومية مصرية، ووزارة السياحة والآثار تنشر 19654 للتواصل مع السائحين.</p><div className="actions"><Link className="btn alt" href="/help">مساعدة</Link><Link className="btn alt" href="/report-issue">إبلاغ عن مشكلة</Link></div></section></main>}
+import Link from 'next/link';
+import { emergencyContacts } from '@/lib/registry';
+
+export default function Emergency() {
+  return <main className="wrap page">
+    <div className="eyebrow">EMERGENCY / طوارئ</div>
+    <h1>لو حصلت مشكلة الآن</h1>
+    <p className="sub">في الخطر الفوري اتصل بالجهة المختصة مباشرة. LUXOR PHARAOH DAY ليست جهة طوارئ ولا تحل محل الجهات الرسمية.</p>
+    <div className="grid emergency-grid">
+      {emergencyContacts.map((contact) => <article className="card emergency-card" key={contact.id}>
+        <span className="tag">OFFICIAL NATIONAL HOTLINE</span>
+        <h2>{contact.number}</h2>
+        <h3>{contact.name.ar} / {contact.name.en}</h3>
+        <a className="btn" href={`tel:${contact.number}`}>اتصال / Call</a>
+        <a className="card-link" href={contact.sourceUrl} target="_blank" rel="noreferrer">مصدر الرقم / Source →</a>
+      </article>)}
+    </div>
+    <section className="section"><h2>عند الاتصال</h2><div className="list"><div>اذكر موقعك أو أقرب علامة واضحة.</div><div>اشرح ما حدث وعدد الأشخاص المتأثرين.</div><div>اتبع تعليمات الجهة المختصة.</div></div></section>
+    <section className="section"><h2>مهم</h2><p className="sub">الأرقام منشورة في دليل هيئة تنشيط السياحة. لا نقدم ضمانًا بأن الاتصال أو تغطية الشبكة متاحان من كل موقع.</p><div className="actions"><Link className="btn alt" href="/help">مساعدة</Link><Link className="btn alt" href="/report-issue">إبلاغ عن مشكلة</Link></div></section>
+  </main>;
+}
