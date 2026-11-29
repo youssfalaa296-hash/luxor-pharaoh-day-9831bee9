@@ -64,6 +64,19 @@
       "sourceUrl": "https://www.experienceegypt.eg/en/usefulinfo",
       "sourceCheckedAt": "2026-11-30",
       "status": "SOURCE_CONFIRMED_NATIONAL_HOTLINE"
+    },
+    {
+      "id": "egypt-police",
+      "name": {
+        "ar": "الشرطة",
+        "en": "Police"
+      },
+      "number": "122",
+      "country": "Egypt",
+      "sourceName": "Egyptian Tourism Authority — Egypt Tourism Guide",
+      "sourceUrl": "https://www.experienceegypt.eg/files/Egypt%20Tourism%20Guide-Eng.pdf",
+      "sourceCheckedAt": "2026-11-30",
+      "status": "SOURCE_CONFIRMED_NATIONAL_HOTLINE"
     }
   ],
   "localDiscoveryCandidates": [
