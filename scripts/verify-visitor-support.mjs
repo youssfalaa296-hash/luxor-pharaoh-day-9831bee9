@@ -6,7 +6,7 @@ const errors = [];
 const ids = new Set();
 const fail = (where, message) => errors.push(`${where}: ${message}`);
 const validDate = (value) => {
-  if (typeof value !== 'string' || !/^\\d{4}-\\d{2}-\\d{2}$/.test(value)) return false;
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const date = new Date(value);
   return Number.isFinite(date.getTime()) && date.toISOString().slice(0,10) === value && date.getTime() <= Date.now();
 };
@@ -28,7 +28,7 @@ for (const [i, contact] of (data.emergencyContacts || []).entries()) {
   if (ids.has(contact.id)) fail(where, 'duplicate id');
   ids.add(contact.id);
   checkNames(where, contact.name);
-  if (!/^\\d{3,6}$/.test(contact.number)) fail(where, 'invalid hotline number');
+  if (!/^\d{3,6}$/.test(contact.number)) fail(where, 'invalid hotline number');
   if (!validHttps(contact.sourceUrl)) fail(where, 'source URL must be HTTPS');
   if (!validDate(contact.sourceCheckedAt)) fail(where, 'invalid source check date');
   if (contact.status !== 'SOURCE_CONFIRMED_NATIONAL_HOTLINE') fail(where, 'hotline status must be source-confirmed');
