@@ -52,7 +52,7 @@ for (const [i, item] of (data.transportReferences || []).entries()) {
   const where = item?.id || `transportReferences[${i}]`;
   if (!validHttps(item.sourceUrl)) fail(where, 'source URL must be HTTPS');
   if (!validDate(item.sourceCheckedAt)) fail(where, 'invalid source check date');
-  if (item.status === 'HISTORICAL_REFERENCE_ONLY' && /current|live|confirmed/i.test(item.note || '')) fail(where, 'historical reference must not claim live status');
+  if (item.status === 'HISTORICAL_REFERENCE_ONLY' && !/do not|not|no longer|does not|without/i.test(item.note || '')) fail(where, 'historical reference must explicitly warn against treating it as current');
 }
 if (data.policy?.noInventedData !== true) fail('policy', 'noInventedData must be true');
 if (errors.length) {
