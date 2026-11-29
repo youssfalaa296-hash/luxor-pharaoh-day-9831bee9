@@ -17,7 +17,10 @@
     "noInventedData": true,
     "pricePolicy": "Do not publish a current price unless a current official ticket source is rechecked and dated.",
     "accessPolicy": "All access states remain NOT_VERIFIED until current official operational evidence is checked.",
-    "sourcePolicy": "Every factual record must carry a source URL, source type, source checked date, and verification status."
+    "sourcePolicy": "Every factual record must carry a source URL, source type, source checked date, and verification status.",
+    "sourceCheckedOn": "2026-11-30",
+    "sourceCheckAgeMeaning": "The date the cited source page was inspected, not the publication date of that source.",
+    "operationalFreshness": "Prices, hours, access, services, and transport must have separate dated operational checks; historical pages do not establish current operations."
   },
   "places": [
     {
@@ -32,7 +35,7 @@
       "evidenceType": "official_monument_page",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/en/monuments/luxor-temple",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "Official page describes the temple, its historical phases, and published visit information. Recheck ticket and hours before displaying them."
@@ -49,7 +52,7 @@
       "evidenceType": "official_archaeological_site_page",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/archaeological-sites/karnak",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "Official page documents the precincts, chapels, sacred lake, and open-air museum; operational details require a same-day check."
@@ -66,7 +69,7 @@
       "evidenceType": "official_world_heritage_page",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "The Ministry describes the approximately 2.7 km processional avenue connecting Karnak and Luxor Temple. Route access and closures need verification."
@@ -83,7 +86,7 @@
       "evidenceType": "official_government_museum_page",
       "sourceName": "State Information Service, Egypt",
       "sourceUrl": "https://sis.gov.eg/en/egypt/tourism/cultural-tourism/museums/luxor-museum-1/",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "Government source identifies the museum on the Nile Corniche and describes its collections. Current hours, ticketing, and visitor services must be rechecked."
@@ -100,7 +103,7 @@
       "evidenceType": "official_museum_page",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/en/museums/mummification-museum/",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "Official page describes the museum collection, visitor policies, and services. Published hours and fees must be checked again before use."
@@ -117,7 +120,7 @@
       "evidenceType": "official_archaeological_site_page",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "The official page describes more than sixty tombs and unfinished tombs. Never equate the number of known tombs with the number open to visitors."
@@ -134,7 +137,7 @@
       "evidenceType": "official_ministry_event_page",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/events/the-anniversary-of-the-discovery-of-queen-nefertari-s-tomb/",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "The Ministry's event page documents Nefertari's tomb and its 2024 closure for humidity monitoring. Current opening status of every tomb must be checked independently."
@@ -151,7 +154,7 @@
       "evidenceType": "official_archaeological_site_page",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "Official site record. Current ticket, hours, access conditions, and any restoration restrictions require rechecking."
@@ -168,7 +171,7 @@
       "evidenceType": "official_monument_page",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/monuments/the-temple-of-medinet-habu/",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "Official page describes the temple and surrounding complex. Confirm current visitor access and ticketing separately."
@@ -185,7 +188,7 @@
       "evidenceType": "official_monument_page",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/monuments/the-ramesseum-the-temple-of-ramses-ii/",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "Official page documents the temple and its reliefs. Do not infer current access from the historical description."
@@ -202,7 +205,7 @@
       "evidenceType": "official_ministry_restoration_news",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/en/news/new-archaeological-discoveries-in-the-project-to-restore-the-colossi-of-memnon-and-the-temple-of-king-amenhotep-iii",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "Official restoration/discovery news identifies the Colossi and Amenhotep III mortuary temple area. Confirm boundaries, access, and works before routing visitors."
@@ -219,7 +222,7 @@
       "evidenceType": "official_world_heritage_page",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "The Ministry identifies the town and tombs of royal-tomb workers as part of Ancient Thebes. Individual tomb access and ticket bundles require separate records."
@@ -236,7 +239,7 @@
       "evidenceType": "official_monument_page",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/monuments/temple-of-dendera",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "Located in Qena Governorate, north of Luxor; present it as an extended day trip, not as a central Luxor stop."
@@ -253,7 +256,7 @@
       "evidenceType": "official_ministry_restoration_announcement",
       "sourceName": "Egyptian Ministry of Tourism and Antiquities",
       "sourceUrl": "https://egymonuments.gov.eg/en/news/restoration-works-on-the-ceiling-of-esna-temple",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "The official announcement confirms the temple and restoration work. Confirm the current public entrance, access route, opening, and ticket before suggesting a visit."
@@ -270,10 +273,214 @@
       "evidenceType": "reputable_news_report_of_official_opening",
       "sourceName": "Reuters",
       "sourceUrl": "https://www.reuters.com/world/africa/egypt-unveils-two-restored-new-kingdom-tombs-luxor-2026-05-14/",
-      "sourceCheckedAt": "2026-11-29",
+      "sourceCheckedAt": "2026-11-30",
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "Reuters reported their restoration and inauguration on 14 May 2026. The opening announcement is not a guarantee of access today; recheck with the Ministry before publishing availability."
+    },
+    {
+      "id": "tomb-ramesses-vi-kv9",
+      "name": {
+        "ar": "مقبرة رمسيس السادس (KV9)",
+        "en": "Tomb of Ramesses VI (KV9)"
+      },
+      "category": "royal_tomb",
+      "zone": "valley_of_kings",
+      "coverage": "core",
+      "evidenceType": "official_ministry_monument_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/monuments/tomb-of-ramesses-vi-kv9/",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry page identifies KV9 and documents its decoration. Current ticket inclusion and opening status remain unverified."
+    },
+    {
+      "id": "tomb-sety-i-kv17",
+      "name": {
+        "ar": "مقبرة سيتي الأول (KV17)",
+        "en": "Tomb of Sety I (KV17)"
+      },
+      "category": "royal_tomb",
+      "zone": "valley_of_kings",
+      "coverage": "core",
+      "evidenceType": "official_ministry_monument_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/monuments/tomb-of-sety-i-kv17/",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry page identifies KV17 and documents its architecture and decoration. Current access and any separate ticket must be checked."
+    },
+    {
+      "id": "tomb-tutankhamun-kv62",
+      "name": {
+        "ar": "مقبرة توت عنخ آمون (KV62)",
+        "en": "Tomb of Tutankhamun (KV62)"
+      },
+      "category": "royal_tomb",
+      "zone": "valley_of_kings",
+      "coverage": "core",
+      "evidenceType": "official_ministry_announcement",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/news/gilded-coffin-of-king-tutankhamun/",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry identifies KV62 in the Valley of the Kings. The page notes the outer coffin was transferred to the Grand Egyptian Museum; do not imply the three coffins are in the tomb."
+    },
+    {
+      "id": "tomb-nakht-tt52",
+      "name": {
+        "ar": "مقبرة نخت (TT52)",
+        "en": "Tomb of Nakht (TT52)"
+      },
+      "category": "private_tomb",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "state_information_service_announcement",
+      "sourceName": "State Information Service, Egypt",
+      "sourceUrl": "https://sis.gov.eg/en/media-center/news/luxor-restores-three-ancient-tombs-to-boost-tourism/",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The government report dated 12 April 2026 says TT52 was already accessible and received conservation upgrades. This does not establish today's operating status."
+    },
+    {
+      "id": "tomb-rebuya-tt416",
+      "name": {
+        "ar": "مقبرة ربويا (TT416)",
+        "en": "Tomb of Rebuya (TT416)"
+      },
+      "category": "private_tomb",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "state_information_service_announcement",
+      "sourceName": "State Information Service, Egypt",
+      "sourceUrl": "https://sis.gov.eg/en/media-center/news/luxor-restores-three-ancient-tombs-to-boost-tourism/",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The government report dated 12 April 2026 described TT416 as being prepared for public opening. Do not mark it open without newer official confirmation."
+    },
+    {
+      "id": "tomb-samut-tt417",
+      "name": {
+        "ar": "مقبرة ساموت (TT417)",
+        "en": "Tomb of Samut (TT417)"
+      },
+      "category": "private_tomb",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "state_information_service_announcement",
+      "sourceName": "State Information Service, Egypt",
+      "sourceUrl": "https://sis.gov.eg/en/media-center/news/luxor-restores-three-ancient-tombs-to-boost-tourism/",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The government report dated 12 April 2026 described TT417 as being prepared for public opening. Do not mark it open without newer official confirmation."
+    },
+    {
+      "id": "tomb-raya-tt159",
+      "name": {
+        "ar": "مقبرة رايا (TT159)",
+        "en": "Tomb of Raya (TT159)"
+      },
+      "category": "private_tomb",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_conservation_announcement",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/news/the-completion-of-conservation-and-training-activities-in-dra-abu-el-naga-in-collaboration-with-the-arce/",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry documents conservation of TT159 in Dra Abu el-Naga. Public access and current opening remain unverified."
+    },
+    {
+      "id": "tomb-niyay-tt286",
+      "name": {
+        "ar": "مقبرة نياي (TT286)",
+        "en": "Tomb of Niyay (TT286)"
+      },
+      "category": "private_tomb",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_conservation_announcement",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/news/the-completion-of-conservation-and-training-activities-in-dra-abu-el-naga-in-collaboration-with-the-arce/",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry documents conservation of TT286 in Dra Abu el-Naga. Public access and current opening remain unverified."
+    },
+    {
+      "id": "temple-of-mut",
+      "name": {
+        "ar": "معبد موت بالكرنك",
+        "en": "Temple of Mut at Karnak"
+      },
+      "category": "temple",
+      "zone": "east_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_karnak_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/archaeological-sites/karnak",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's Karnak page identifies the Mut precinct and its temple. Treat it as a separately described precinct, not as proof of independent ticket availability."
+    },
+    {
+      "id": "temple-of-khonsu",
+      "name": {
+        "ar": "معبد خونسو بالكرنك",
+        "en": "Temple of Khonsu at Karnak"
+      },
+      "category": "temple",
+      "zone": "east_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_karnak_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/archaeological-sites/karnak",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's Karnak page identifies the Temple of Khonsu within the Amun precinct. Current public access is not separately confirmed."
+    },
+    {
+      "id": "temple-of-tod",
+      "name": {
+        "ar": "معبد الطود",
+        "en": "Temple of Tod"
+      },
+      "category": "temple",
+      "zone": "south_excursion",
+      "coverage": "extended",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's published ticket schedule dated November 2024 lists Temple of Tod. This confirms the site's inclusion in the official schedule, not today's price or opening."
+    },
+    {
+      "id": "tombs-of-al-moalla",
+      "name": {
+        "ar": "مقابر المعلا",
+        "en": "Tombs of al-Moalla"
+      },
+      "category": "necropolis",
+      "zone": "south_excursion",
+      "coverage": "extended",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's published ticket schedule dated November 2024 lists the Tombs of al-Moalla. This confirms the site's inclusion in the official schedule, not today's price or opening."
     }
   ],
   "discoveryCandidates": [
