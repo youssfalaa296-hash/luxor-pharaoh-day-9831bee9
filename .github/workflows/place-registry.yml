@@ -5,7 +5,9 @@ on:
     branches: [main]
     paths:
       - 'data/place-registry.v1.json'
+      - 'data/visitor-support.v1.json'
       - 'scripts/verify-place-registry.mjs'
+      - 'scripts/verify-visitor-support.mjs'
       - 'package.json'
       - 'package-lock.json'
       - '.github/workflows/place-registry.yml'
