@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { buildDay } from '@/lib/smart-day';
 import { categoryLabels, zoneLabels } from '@/lib/registry';
 
-const interests = ['آثار وتاريخ','تصوير','النيل','تجربة محلية'];
+const interests = ['آثار ومعابد','تصوير','مقابر ملكية','مقابر النبلاء','متاحف','رحلات خارج الأقصر'];
 const durations = ['2h','half','full'] as const;
 export default function SmartDay() {
   const [duration,setDuration] = useState<typeof durations[number]>('half');
