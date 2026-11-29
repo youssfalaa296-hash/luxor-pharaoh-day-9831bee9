@@ -44,3 +44,5 @@ jobs:
         run: npm ci
       - name: Validate registry
         run: npm run verify:places
+      - name: Validate visitor support
+        run: npm run verify:support
