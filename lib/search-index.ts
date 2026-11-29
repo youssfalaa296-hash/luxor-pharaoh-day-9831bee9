@@ -1,6 +1,8 @@
 export type SearchItem={title:string;arabic:string;description:string;href:string;intent:string;keywords:string[]};
 
 export const searchIndex:SearchItem[]=[
+  {title:'Visitor Services',arabic:'مستشفيات وصيدليات ومساعدة',description:'أرقام الطوارئ الرسمية وخدمات محلية تحتاج تأكيدًا قبل الاعتماد.',href:'/services',intent:'visitor_services',keywords:['مستشفى','مستشفيات','صيدلية','صيدليات','طوارئ','اسعاف','شرطة','مساعدة','دورة مياه','حمام','استراحة','مرفق','hospital','pharmacy','emergency','toilet','rest']},
+  {title:'Tombs & Individual Sites',arabic:'المقابر والمواقع الفرعية',description:'ابحث عن المقابر المسماة داخل وادي الملوك ومناطق البر الغربي.',href:'/experiences',intent:'tombs',keywords:['KV9','KV17','KV62','TT52','TT416','TT417','TT159','TT286','رمسيس السادس','سيتي الاول','توت عنخ امون','نخت','ربويا','ساموت','رايا','نياي','مقبرة','مقابر','tomb','tombs']},
   {title:'Explore',arabic:'استكشف المعالم',description:'المعالم والمعلومات الرسمية ومواعيد الزيارة والأسعار المنشورة.',href:'/experiences',intent:'sights',keywords:['معالم','آثار','معبد','مقابر','temple','tomb','sights','explore']},
   {title:'Price Check',arabic:'فحص الأسعار',description:'راجع السعر المنشور والمصدر وتاريخ المراجعة.',href:'/price-check',intent:'prices',keywords:['سعر','اسعار','تذكرة','تذاكر','price','ticket','tickets','cost']},
   {title:'What Can I Do Now?',arabic:'ماذا أفعل الآن؟',description:'خطة سريعة حسب الوقت والبداية والاهتمامات والميزانية.',href:'/what-can-i-do-now',intent:'planner',keywords:['الان','الآن','وقت','ساعتين','نصف يوم','يوم كامل','now','today','plan']},
