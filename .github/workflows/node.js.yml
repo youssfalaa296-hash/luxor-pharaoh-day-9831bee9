@@ -47,6 +47,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Place registry validation
+        run: npm run verify:places
+
       - name: Security audit
         run: npm audit --omit=dev --audit-level=high
 
