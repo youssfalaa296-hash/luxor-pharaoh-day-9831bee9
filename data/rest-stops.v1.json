@@ -16,7 +16,7 @@
         "ar": "كورنيش النيل – البر الشرقي",
         "en": "Nile Corniche – East Bank"
       },
-      "category": "public_promande",
+      "category": "public_promenade",
       "zone": "east_bank",
       "coverage": "core",
       "publicStatus": "PUBLIC_SPACE_SOURCE_CONFIRMED",
@@ -49,7 +49,7 @@
         "ar": "كورنيش النيل – البر الغربي",
         "en": "Nile Corniche – West Bank"
       },
-      "category": "public_promande",
+      "category": "public_promenade",
       "zone": "west_bank",
       "coverage": "core",
       "publicStatus": "PUBLIC_SPACE_SOURCE_CONFIRMED",
