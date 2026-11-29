@@ -15,11 +15,12 @@
     "typecheck": "tsc --noEmit",
     "verify:project": "node scripts/verify-project.mjs",
     "verify:lockfile": "node scripts/verify-lockfile.mjs",
-    "verify": "npm run verify:project && npm run verify:lockfile && npm run verify:freshness && npm run lint && npm run typecheck && npm run verify:places && npm run verify:support",
+    "verify": "npm run verify:project && npm run verify:lockfile && npm run verify:freshness && npm run lint && npm run typecheck && npm run verify:places && npm run verify:support && npm run verify:rest",
     "preflight": "npm run verify",
     "verify:freshness": "node scripts/check-freshness.mjs",
     "verify:places": "node scripts/verify-place-registry.mjs",
-    "verify:support": "node scripts/verify-visitor-support.mjs"
+    "verify:support": "node scripts/verify-visitor-support.mjs",
+    "verify:rest": "node scripts/verify-rest-stops.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
