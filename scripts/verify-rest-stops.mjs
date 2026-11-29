@@ -9,7 +9,7 @@ const today = (() => {
   const part = (type) => parts.find((item) => item.type === type)?.value;
   return `${part('year')}-${part('month')}-${part('day')}`;
 })();
-const validDate = (value) => typeof value === 'string' && /^\\d{4}-\\d{2}-\\d{2}$/.test(value) && value <= today;
+const validDate = (value) => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && value <= today;
 const validHttps = (value) => {
   try { return new URL(value).protocol === 'https:'; } catch { return false; }
 };
