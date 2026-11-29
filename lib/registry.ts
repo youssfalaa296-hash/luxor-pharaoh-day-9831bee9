@@ -35,7 +35,7 @@ export const categoryLabels: Record<string, { ar: string; en: string }> = {
   monument: { ar: 'أثر', en: 'Monument' },
   archaeological_village_and_tombs: { ar: 'قرية أثرية ومقابر', en: 'Archaeological village and tombs' },
   necropolis: { ar: 'جبانة أثرية', en: 'Necropolis' },
-  public_promande: { ar: 'ممشى عام', en: 'Public promenade' },
+  public_promenade: { ar: 'ممشى عام', en: 'Public promenade' },
   public_square: { ar: 'ساحة عامة', en: 'Public square' },
   garden: { ar: 'حديقة', en: 'Garden' },
   public_toilet: { ar: 'دورة مياه', en: 'Public toilet' },
