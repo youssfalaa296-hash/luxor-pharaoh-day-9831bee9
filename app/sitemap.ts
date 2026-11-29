@@ -6,7 +6,7 @@ const paths = [
   '/', '/search', '/visitor-center', '/rescue', '/vib', '/live-now',
   '/smart-day', '/fair-deal', '/family-mode', '/photo-mode', '/night-plan',
   '/tourist-pocket', '/soundtrack', '/visitor-guide', '/emergency',
-  '/experiences', '/price-check', '/what-can-i-do-now', '/transport',
+  '/experiences', '/price-check', '/what-can-i-do-now', '/transport', '/services',
   '/before-you-buy', '/plan', '/help', '/trust', '/report-issue', '/faq',
   '/privacy', '/terms', '/advanced', '/contact'
 ];
@@ -17,6 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: new URL(path, siteUrl).toString(),
     lastModified,
     changeFrequency: 'weekly',
-    priority: path === '/' ? 1 : path === '/visitor-center' ? 0.95 : 0.7
+    priority: path === '/' ? 1 : path === '/visitor-center' ? 0.95 : path === '/services' ? 0.85 : 0.7
   }));
 }

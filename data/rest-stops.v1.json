@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "project": "LUXOR PHARAOH DAY",
+  "coverage": "Greater Luxor",
+  "sourceCheckedAt": "2026-11-30",
+  "policy": {
+    "publicEntry": "Do not infer current public entry from the place name or historical description.",
+    "amenities": "Reported amenities are not proof that each amenity is currently available, maintained, accessible, or free.",
+    "restRecommendation": "Do not label a place as a reliable rest stop until shade, seating, toilets, water, accessibility, lighting, safety, and current access are field-checked.",
+    "noInventedData": true
+  },
+  "publicSpaces": [
+    {
+      "id": "east-bank-nile-corniche",
+      "name": {
+        "ar": "كورنيش النيل – البر الشرقي",
+        "en": "Nile Corniche – East Bank"
+      },
+      "category": "public_promenade",
+      "zone": "east_bank",
+      "coverage": "core",
+      "publicStatus": "PUBLIC_SPACE_SOURCE_CONFIRMED",
+      "sourceType": "official_government_report",
+      "sourceName": "State Information Service / MENA",
+      "sourceUrl": "https://sis.gov.eg/en/media-center/news/pm-inspects-nile-corniche-development-in-luxor/",
+      "sourcePublishedAt": "2026-01-03",
+      "sourceCheckedAt": "2026-11-30",
+      "reportedAmenities": [
+        "paving repairs and upgrades",
+        "lighting pole replacement",
+        "expanded greenery"
+      ],
+      "amenitiesStatus": "GOVERNMENT_REPORTED_NOT_FIELD_VERIFIED",
+      "currentAccessStatus": "NOT_VERIFIED",
+      "restSuitabilityStatus": "NOT_FIELD_VERIFIED",
+      "fieldChecks": [
+        "confirm current continuous pedestrian access",
+        "locate actual benches and shade",
+        "verify public toilets and drinking water nearby",
+        "check step-free routes and uneven surfaces",
+        "check lighting and maintenance",
+        "verify safety and local access restrictions"
+      ],
+      "notes": "A government report documents a development inspection and upgrades on the East Bank Corniche. It does not certify every section or amenity as currently available."
+    },
+    {
+      "id": "west-bank-nile-corniche",
+      "name": {
+        "ar": "كورنيش النيل – البر الغربي",
+        "en": "Nile Corniche – West Bank"
+      },
+      "category": "public_promenade",
+      "zone": "west_bank",
+      "coverage": "core",
+      "publicStatus": "PUBLIC_SPACE_SOURCE_CONFIRMED",
+      "sourceType": "official_government_report",
+      "sourceName": "State Information Service / MENA",
+      "sourceUrl": "https://sis.gov.eg/en/media-center/news/pm-inspects-nile-corniche-development-in-luxor/",
+      "sourcePublishedAt": "2026-01-03",
+      "sourceCheckedAt": "2026-11-30",
+      "reportedAmenities": [
+        "glass walkway",
+        "tourist bazaars",
+        "restaurants",
+        "open-air theater",
+        "fountain",
+        "parking",
+        "pergolas",
+        "benches",
+        "green spaces",
+        "tourist docks"
+      ],
+      "amenitiesStatus": "GOVERNMENT_REPORTED_NOT_FIELD_VERIFIED",
+      "currentAccessStatus": "NOT_VERIFIED",
+      "restSuitabilityStatus": "NOT_FIELD_VERIFIED",
+      "fieldChecks": [
+        "confirm which promenade segments are open",
+        "confirm benches and pergolas remain usable",
+        "identify public vs commercial facilities",
+        "verify toilets, shade, water and seating",
+        "check access for wheelchairs and strollers",
+        "check lighting, safety and construction/maintenance status"
+      ],
+      "notes": "The government report described these features as part of the West Bank development works. It does not prove each feature is currently open or freely accessible."
+    },
+    {
+      "id": "luxor-temple-square",
+      "name": {
+        "ar": "ساحة معبد الأقصر",
+        "en": "Luxor Temple Square"
+      },
+      "category": "public_square",
+      "zone": "east_bank",
+      "coverage": "core",
+      "publicStatus": "DISCOVERY_ONLY",
+      "sourceType": "third_party_place_listing",
+      "sourceName": "Local place listing search",
+      "sourceUrl": null,
+      "sourcePublishedAt": null,
+      "sourceCheckedAt": "2026-11-30",
+      "reportedAmenities": [],
+      "amenitiesStatus": "NOT_VERIFIED",
+      "currentAccessStatus": "NOT_VERIFIED",
+      "restSuitabilityStatus": "NOT_FIELD_VERIFIED",
+      "fieldChecks": [
+        "confirm public boundaries and free entry",
+        "confirm usable seating and shade",
+        "confirm toilets nearby",
+        "check solicitation and safe access",
+        "check step-free entry and pavement condition"
+      ],
+      "notes": "A local place listing identifies a square/plaza by Luxor Temple. Public access and free-entry conditions need field confirmation."
+    },
+    {
+      "id": "commonwealth-public-garden",
+      "name": {
+        "ar": "حديقة الكومنولث",
+        "en": "Commonwealth Public Garden"
+      },
+      "category": "garden",
+      "zone": "east_bank_karnak",
+      "coverage": "core",
+      "publicStatus": "DISCOVERY_ONLY",
+      "sourceType": "third_party_place_listing",
+      "sourceName": "Local place listing search",
+      "sourceUrl": null,
+      "sourcePublishedAt": null,
+      "sourceCheckedAt": "2026-11-30",
+      "reportedAmenities": [],
+      "amenitiesStatus": "NOT_VERIFIED",
+      "currentAccessStatus": "NOT_VERIFIED",
+      "restSuitabilityStatus": "NOT_FIELD_VERIFIED",
+      "fieldChecks": [
+        "confirm exact entrance and coordinates",
+        "confirm public status and free entry",
+        "confirm current maintenance and opening",
+        "verify shade, benches and drinking water",
+        "verify toilets and step-free access",
+        "check safety and lighting"
+      ],
+      "notes": "A third-party place listing identifies a garden in the Karnak area. Do not present it as a guaranteed public park until access and conditions are checked."
+    },
+    {
+      "id": "karnak-temple-public-toilet",
+      "name": {
+        "ar": "دورة مياه زوار معبد الكرنك",
+        "en": "Karnak Temple Visitor Toilet"
+      },
+      "category": "public_toilet",
+      "zone": "east_bank_karnak",
+      "coverage": "core",
+      "publicStatus": "SERVICE_SOURCE_CONFIRMED",
+      "sourceType": "official_ministry_services_listing",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/archaeological-sites/karnak",
+      "sourcePublishedAt": null,
+      "sourceCheckedAt": "2026-11-30",
+      "reportedAmenities": [
+        "toilet"
+      ],
+      "amenitiesStatus": "OFFICIAL_PAGE_LISTS_SERVICE_LOCATION_NOT_SPECIFIED",
+      "currentAccessStatus": "NOT_VERIFIED",
+      "restSuitabilityStatus": "NOT_APPLICABLE",
+      "fieldChecks": [
+        "ask staff for exact current location",
+        "confirm visitor access and any fee",
+        "confirm cleanliness and operating status",
+        "check accessible toilet availability"
+      ],
+      "notes": "The Ministry's Karnak page lists a toilet under site services. The page does not specify its location, fee, accessibility, or live operating condition."
+    }
+  ],
+  "discoveryOnlyCount": 2
+}

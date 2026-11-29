@@ -15,14 +15,18 @@
     "typecheck": "tsc --noEmit",
     "verify:project": "node scripts/verify-project.mjs",
     "verify:lockfile": "node scripts/verify-lockfile.mjs",
-    "verify": "npm run verify:project && npm run verify:lockfile && npm run verify:freshness && npm run lint && npm run typecheck",
+    "verify": "npm run verify:project && npm run verify:lockfile && npm run verify:freshness && npm run lint && npm run typecheck && npm run verify:source-data",
     "preflight": "npm run verify",
-    "verify:freshness": "node scripts/check-freshness.mjs"
+    "verify:freshness": "node scripts/check-freshness.mjs",
+    "verify:places": "node scripts/verify-place-registry.mjs",
+    "verify:support": "node scripts/verify-visitor-support.mjs",
+    "verify:rest": "node scripts/verify-rest-stops.mjs",
+    "verify:source-data": "npm run verify:places && npm run verify:support && npm run verify:rest"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.0.0",
-    "next": "16.4.2",
+    "next": "16.4.6",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
@@ -32,7 +36,7 @@
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.4.2",
+    "eslint-config-next": "16.4.6",
     "typescript": "^5.9.0"
   }
 }

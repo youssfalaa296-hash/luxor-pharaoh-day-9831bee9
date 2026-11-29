@@ -3,14 +3,25 @@ import fs from 'node:fs';
 const sites = JSON.parse(fs.readFileSync('data/official-sites.json', 'utf8'));
 const maxAgeDays = 14;
 const dueSoonDays = 3;
-const now = Date.now();
+const today = (() => {
+  const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+  const part = (type) => parts.find((item) => item.type === type)?.value;
+  return `${part('year')}-${part('month')}-${part('day')}`;
+})();
 const allowedStatuses = new Set(['VERIFIED', 'ESTIMATED', 'NEEDS_REVIEW']);
 const errors = [];
 const seenIds = new Set();
 
+const dateOrdinal = (iso) => {
+  if (typeof iso !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return NaN;
+  const [year, month, day] = iso.split('-').map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return date.toISOString().slice(0, 10) === iso ? Math.floor(date.getTime() / 86400000) : NaN;
+};
 const ageDays = (iso) => {
-  const t = Date.parse(iso);
-  return Number.isFinite(t) ? Math.floor((now - t) / 86400000) : Infinity;
+  const reviewed = dateOrdinal(iso);
+  const current = dateOrdinal(today);
+  return Number.isFinite(reviewed) && Number.isFinite(current) ? current - reviewed : Infinity;
 };
 
 if (!Array.isArray(sites) || sites.length === 0) {
@@ -44,11 +55,11 @@ for (const [index, site] of sites.entries()) {
 
   if (typeof site.lastReviewed === 'string') {
     const isIsoDate = /^\d{4}-\d{2}-\d{2}$/.test(site.lastReviewed);
-    const timestamp = Date.parse(site.lastReviewed);
-    if (!isIsoDate || !Number.isFinite(timestamp) || new Date(timestamp).toISOString().slice(0, 10) !== site.lastReviewed) {
+    const ordinal = dateOrdinal(site.lastReviewed);
+    if (!isIsoDate || !Number.isFinite(ordinal)) {
       errors.push(`${label}: lastReviewed must be a valid YYYY-MM-DD date`);
-    } else if (timestamp > now) {
-      errors.push(`${label}: lastReviewed cannot be in the future`);
+    } else if (site.lastReviewed > today) {
+      errors.push(`${label}: lastReviewed cannot be in the future in Africa/Cairo timezone`);
     }
   }
 
