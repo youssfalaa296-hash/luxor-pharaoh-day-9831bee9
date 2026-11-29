@@ -76,6 +76,24 @@ Sources:
 - Search now includes individual tomb identifiers and visitor services.
 - Visitor Center links to the new services directory.
 
+
+## Public rest spaces and visitor facilities
+File: `data/rest-stops.v1.json`
+
+Five public-space / facility records are now separated from commercial services:
+- East Bank Nile Corniche — government report dated 3 January 2026 documents paving, lighting and greenery upgrades.
+- West Bank Nile Corniche — the same government report describes a glass walkway, pergolas, benches, green spaces, docks and other development features.
+- Luxor Temple Square — third-party place listing; public-entry conditions remain unverified.
+- Commonwealth Public Garden — third-party discovery listing; exact access and free-entry policy remain unverified.
+- Karnak Temple visitor toilet — the Ministry's Karnak page explicitly lists a toilet service; its exact location, fee, accessibility and live operation are not stated.
+
+All current access and rest-suitability states remain unverified. The new `/services` page separates these public spaces from hospitals, pharmacies, ferry nodes and other local service leads.
+
+Official government source for the Corniche works: https://sis.gov.eg/en/media-center/news/pm-inspects-nile-corniche-development-in-luxor/  
+Official Karnak service source: https://egymonuments.gov.eg/archaeological-sites/karnak
+
+The date validation scripts now use the `Africa/Cairo` calendar date so that a local review performed just after midnight in Egypt is not incorrectly rejected as a future date by a UTC-based GitHub runner.
+
 ## Automated quality gates
 - `npm run verify:places`: schema / bilingual names / unique IDs / HTTPS source / source dates / no unsupported access, hours or price claims.
 - `npm run verify:support`: emergency hotline source and format checks; local listing status checks; transport historical-reference checks.
