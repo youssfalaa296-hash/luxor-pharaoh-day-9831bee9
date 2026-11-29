@@ -17,6 +17,7 @@ export const publicRestStops = restStops.publicSpaces;
 export const zoneLabels: Record<string, { ar: string; en: string }> = {
   east_bank: { ar: 'البر الشرقي', en: 'East Bank' },
   west_bank: { ar: 'البر الغربي', en: 'West Bank' },
+  valley_of_kings: { ar: 'وادي الملوك', en: 'Valley of the Kings' },
   east_bank_karnak: { ar: 'منطقة الكرنك', en: 'Karnak area' },
   north_excursion: { ar: 'رحلة شمال الأقصر', en: 'North of Luxor excursion' },
   south_excursion: { ar: 'رحلة جنوب الأقصر', en: 'South of Luxor excursion' },
