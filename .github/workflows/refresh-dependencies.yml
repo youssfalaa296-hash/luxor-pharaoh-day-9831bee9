@@ -6,6 +6,7 @@ on:
       - research/verified-luxor-place-registry-2026-11-29
     paths:
       - 'package.json'
+      - '.github/workflows/refresh-dependencies.yml'
 
 permissions:
   contents: write
@@ -37,7 +38,7 @@ jobs:
           test "$(node --version)" = "v24.21.0"
           test "$(npm --version)" = "11.19.0"
       - name: Regenerate lockfile from declared patched dependencies
-        run: npm install --package-lock-only --ignore-scripts
+        run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund
       - name: Commit lockfile on research branch only
         run: |
           set -euo pipefail
