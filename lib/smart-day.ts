@@ -11,10 +11,12 @@ export type BuilderInput = {
 
 function score(place: (typeof verifiedPlaces)[number], interest: string, kids: boolean) {
   let value = 0;
-  if (interest === 'آثار وتاريخ') value += 5;
-  if (interest === 'تصوير' && ['temple','temple_complex','royal_tomb','private_tomb','mortuary_temple','monument'].includes(place.category)) value += 5;
-  if (interest === 'النيل' && place.zone === 'east_bank') value += 2;
-  if (interest === 'تجربة محلية' && place.coverage === 'core') value += 1;
+  if (interest === 'آثار ومعابد') value += ['temple','temple_complex','mortuary_temple','monument','archaeological_route'].includes(place.category) ? 5 : 1;
+  if (interest === 'تصوير') value += ['temple','temple_complex','royal_tomb','private_tomb','private_tombs','mortuary_temple','monument'].includes(place.category) ? 5 : 2;
+  if (interest === 'مقابر ملكية') value += ['royal_tomb','royal_necropolis'].includes(place.category) ? 7 : 0;
+  if (interest === 'مقابر النبلاء') value += ['private_tomb','private_tombs','necropolis','archaeological_village_and_tombs'].includes(place.category) ? 7 : 0;
+  if (interest === 'متاحف') value += place.category === 'museum' ? 8 : 0;
+  if (interest === 'رحلات خارج الأقصر') value += place.coverage === 'extended' ? 8 : 0;
   if (kids && place.category === 'museum') value += 2;
   if (place.coverage === 'core') value += 1;
   return value;
