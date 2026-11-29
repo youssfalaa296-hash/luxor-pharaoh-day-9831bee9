@@ -1,5 +1,6 @@
 import placeRegistry from '@/data/place-registry.v1.json';
 import visitorSupport from '@/data/visitor-support.v1.json';
+import restStops from '@/data/rest-stops.v1.json';
 
 export type PlaceRecord = (typeof placeRegistry.places)[number];
 export type DiscoveryCandidate = (typeof placeRegistry.discoveryCandidates)[number];
@@ -11,6 +12,7 @@ export const discoveryCandidates = placeRegistry.discoveryCandidates;
 export const emergencyContacts = visitorSupport.emergencyContacts;
 export const localServiceCandidates = visitorSupport.localDiscoveryCandidates;
 export const transportReferences = visitorSupport.transportReferences;
+export const publicRestStops = restStops.publicSpaces;
 
 export const zoneLabels: Record<string, { ar: string; en: string }> = {
   east_bank: { ar: 'البر الشرقي', en: 'East Bank' },
@@ -33,4 +35,8 @@ export const categoryLabels: Record<string, { ar: string; en: string }> = {
   monument: { ar: 'أثر', en: 'Monument' },
   archaeological_village_and_tombs: { ar: 'قرية أثرية ومقابر', en: 'Archaeological village and tombs' },
   necropolis: { ar: 'جبانة أثرية', en: 'Necropolis' },
+  public_promande: { ar: 'ممشى عام', en: 'Public promenade' },
+  public_square: { ar: 'ساحة عامة', en: 'Public square' },
+  garden: { ar: 'حديقة', en: 'Garden' },
+  public_toilet: { ar: 'دورة مياه', en: 'Public toilet' },
 };
