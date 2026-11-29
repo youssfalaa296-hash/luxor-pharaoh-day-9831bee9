@@ -481,6 +481,222 @@
       "factStatus": "SOURCE_CONFIRMED",
       "accessStatus": "NOT_VERIFIED",
       "notes": "The Ministry's published ticket schedule dated November 2024 lists the Tombs of al-Moalla. This confirms the site's inclusion in the official schedule, not today's price or opening."
+    },
+    {
+      "id": "tt100-rekhmire",
+      "name": {
+        "ar": "مقبرة رخ مي رع (TT100)",
+        "en": "Tomb of Rekhmire (TT100)"
+      },
+      "category": "private_tomb",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists the Tomb of Rekhmire together with the Tomb of Sennefer. This confirms official listing, not current opening."
+    },
+    {
+      "id": "tt96-sennefer",
+      "name": {
+        "ar": "مقبرة سن نفر (TT96)",
+        "en": "Tomb of Sennefer (TT96)"
+      },
+      "category": "private_tomb",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists the Tomb of Sennefer together with the Tomb of Rekhmire. This confirms official listing, not current opening."
+    },
+    {
+      "id": "tt56-userhat",
+      "name": {
+        "ar": "مقبرة أوسر حات (TT56)",
+        "en": "Tomb of Userhat (TT56)"
+      },
+      "category": "private_tomb",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists the Tombs of Userhat and Khonsu. This confirms official listing, not current opening."
+    },
+    {
+      "id": "tt31-khonsu",
+      "name": {
+        "ar": "مقبرة خونسو (TT31)",
+        "en": "Tomb of Khonsu (TT31)"
+      },
+      "category": "private_tomb",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists the Tombs of Userhat and Khonsu. This confirms official listing, not current opening."
+    },
+    {
+      "id": "tt279-pabasa",
+      "name": {
+        "ar": "مقبرة باباسا (TT279)",
+        "en": "Tomb of Pabasa (TT279)"
+      },
+      "category": "private_tomb",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists the Tomb of Pabasa. This confirms official listing, not current opening."
+    },
+    {
+      "id": "al-asasif-necropolis",
+      "name": {
+        "ar": "جبانة العساسيف",
+        "en": "Al-Asasif Necropolis"
+      },
+      "category": "necropolis",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists the Tombs of al-Asasif. Individual tomb access must be recorded separately."
+    },
+    {
+      "id": "al-khokha-necropolis",
+      "name": {
+        "ar": "جبانة الخوخة",
+        "en": "Khokha Necropolis"
+      },
+      "category": "necropolis",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists the Tombs of al-Khokha. Individual tomb access must be recorded separately."
+    },
+    {
+      "id": "roy-and-shuroy-tombs",
+      "name": {
+        "ar": "مقبرتا روي وشروي",
+        "en": "Tombs of Roy and Shuroy"
+      },
+      "category": "private_tombs",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists the Tombs of Roy and Shuroy. Current access remains unverified."
+    },
+    {
+      "id": "qurnet-murai-necropolis",
+      "name": {
+        "ar": "جبانة قرنة مرعي",
+        "en": "Qurnet Murai Necropolis"
+      },
+      "category": "necropolis",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists Qurnet Murai. Individual tomb access must be recorded separately."
+    },
+    {
+      "id": "temple-of-seti-i-qurna",
+      "name": {
+        "ar": "معبد سيتي الأول بالقرنة",
+        "en": "Temple of Seti I at Qurna"
+      },
+      "category": "temple",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists the Temple of Seti I. Current opening and ticket conditions remain unverified."
+    },
+    {
+      "id": "temple-of-isis-deir-el-shelwit",
+      "name": {
+        "ar": "معبد إيزيس بدير الشلويط",
+        "en": "Temple of Isis at Deir el-Shelwit"
+      },
+      "category": "temple",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists the Temple of Isis. Current opening and ticket conditions remain unverified."
+    },
+    {
+      "id": "temple-of-merenptah",
+      "name": {
+        "ar": "معبد مرنبتاح",
+        "en": "Temple of Merenptah"
+      },
+      "category": "mortuary_temple",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_ticket_schedule_pdf",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities — official ticket schedule (November 2024)",
+      "sourceUrl": "https://www.mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf",
+      "sourcePublishedAt": "2024-11-05",
+      "sourceCheckedAt": "2026-11-30",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's November 2024 official ticket schedule lists the Temple of Merenptah. Current opening and ticket conditions remain unverified."
     }
   ],
   "discoveryCandidates": [
