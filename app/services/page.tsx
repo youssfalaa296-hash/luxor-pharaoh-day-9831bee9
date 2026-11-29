@@ -1,4 +1,4 @@
-import { emergencyContacts, localServiceCandidates } from '@/lib/registry';
+import { emergencyContacts, localServiceCandidates, publicRestStops, categoryLabels, zoneLabels } from '@/lib/registry';
 
 const labels: Record<string, string> = {
   hospital: 'مستشفى / Hospital',
