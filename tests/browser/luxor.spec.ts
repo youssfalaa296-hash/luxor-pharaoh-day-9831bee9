@@ -4,6 +4,7 @@ const routes = [
   '/',
   '/search?q=price',
   '/experiences',
+  '/services',
   '/price-check',
   '/what-can-i-do-now',
   '/transport',
@@ -56,6 +57,18 @@ for (const route of routes) {
     expect(errors, `browser errors on ${route}`).toEqual([]);
   });
 }
+
+test('visitor services page distinguishes official hotlines from unverified local leads', async ({ page }) => {
+  await page.goto('/services', { waitUntil: 'networkidle' });
+  await expect(page.getByRole('heading', { name: /المساعدة والراحة أثناء يومك/i })).toBeVisible();
+  await expect(page.getByText('126')).toBeVisible();
+  await expect(page.getByText('123')).toBeVisible();
+  await expect(page.getByText('180')).toBeVisible();
+  await expect(page.getByText(/أماكن عامة للراحة/i)).toBeVisible();
+  await expect(page.getByText(/ACCESS NOT VERIFIED/i).first()).toBeVisible();
+  await expect(page.getByText(/DISCOVERY ONLY · CALL TO CONFIRM/i).first()).toBeVisible();
+  await expect(page.getByText(/مستشفى الكرنك الدولي/i)).toBeVisible();
+});
 
 test('visitor search returns a useful local result and keeps raw query out of analytics attributes', async ({ page }) => {
   await page.goto('/', { waitUntil: 'networkidle' });
@@ -191,7 +204,7 @@ test('service worker registers and offline fallback is available', async ({ page
 });
 
 test('critical routes expose a usable main landmark', async ({ page }) => {
-  for (const route of ['/', '/price-check', '/smart-day', '/rescue', '/tourist-pocket']) {
+  for (const route of ['/', '/price-check', '/smart-day', '/services', '/rescue', '/tourist-pocket']) {
     await page.goto(route, { waitUntil: 'networkidle' });
     await expect(page.locator('main')).toBeVisible();
   }
