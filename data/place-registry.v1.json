@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "project": "LUXOR PHARAOH DAY",
+  "scope": {
+    "core": "Luxor city and East/West Banks",
+    "extended": [
+      "Dendera, Qena Governorate",
+      "Esna, Luxor Governorate"
+    ],
+    "languages": [
+      "ar",
+      "en"
+    ]
+  },
+  "policy": {
+    "facts": "A source-confirmed record proves the place identity or historical/contextual fact only; it does not prove current public access, opening, ticket price, amenities, or transport operation.",
+    "noInventedData": true,
+    "pricePolicy": "Do not publish a current price unless a current official ticket source is rechecked and dated.",
+    "accessPolicy": "All access states remain NOT_VERIFIED until current official operational evidence is checked.",
+    "sourcePolicy": "Every factual record must carry a source URL, source type, source checked date, and verification status."
+  },
+  "places": [
+    {
+      "id": "luxor-temple",
+      "name": {
+        "ar": "معبد الأقصر",
+        "en": "Luxor Temple"
+      },
+      "category": "temple",
+      "zone": "east_bank",
+      "coverage": "core",
+      "evidenceType": "official_monument_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/monuments/luxor-temple",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "Official page describes the temple, its historical phases, and published visit information. Recheck ticket and hours before displaying them."
+    },
+    {
+      "id": "karnak-complex",
+      "name": {
+        "ar": "مجمع معابد الكرنك",
+        "en": "Karnak Temple Complex"
+      },
+      "category": "temple_complex",
+      "zone": "east_bank",
+      "coverage": "core",
+      "evidenceType": "official_archaeological_site_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/archaeological-sites/karnak",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "Official page documents the precincts, chapels, sacred lake, and open-air museum; operational details require a same-day check."
+    },
+    {
+      "id": "avenue-of-sphinxes",
+      "name": {
+        "ar": "طريق الكباش",
+        "en": "Avenue of Sphinxes"
+      },
+      "category": "archaeological_route",
+      "zone": "east_bank",
+      "coverage": "core",
+      "evidenceType": "official_world_heritage_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry describes the approximately 2.7 km processional avenue connecting Karnak and Luxor Temple. Route access and closures need verification."
+    },
+    {
+      "id": "luxor-museum",
+      "name": {
+        "ar": "متحف الأقصر",
+        "en": "Luxor Museum"
+      },
+      "category": "museum",
+      "zone": "east_bank",
+      "coverage": "core",
+      "evidenceType": "official_government_museum_page",
+      "sourceName": "State Information Service, Egypt",
+      "sourceUrl": "https://sis.gov.eg/en/egypt/tourism/cultural-tourism/museums/luxor-museum-1/",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "Government source identifies the museum on the Nile Corniche and describes its collections. Current hours, ticketing, and visitor services must be rechecked."
+    },
+    {
+      "id": "mummification-museum",
+      "name": {
+        "ar": "متحف التحنيط",
+        "en": "Mummification Museum"
+      },
+      "category": "museum",
+      "zone": "east_bank",
+      "coverage": "core",
+      "evidenceType": "official_museum_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/museums/mummification-museum/",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "Official page describes the museum collection, visitor policies, and services. Published hours and fees must be checked again before use."
+    },
+    {
+      "id": "valley-of-kings",
+      "name": {
+        "ar": "وادي الملوك",
+        "en": "Valley of the Kings"
+      },
+      "category": "royal_necropolis",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_archaeological_site_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The official page describes more than sixty tombs and unfinished tombs. Never equate the number of known tombs with the number open to visitors."
+    },
+    {
+      "id": "valley-of-queens",
+      "name": {
+        "ar": "وادي الملكات",
+        "en": "Valley of the Queens"
+      },
+      "category": "royal_necropolis",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_event_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/events/the-anniversary-of-the-discovery-of-queen-nefertari-s-tomb/",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry's event page documents Nefertari's tomb and its 2024 closure for humidity monitoring. Current opening status of every tomb must be checked independently."
+    },
+    {
+      "id": "deir-al-bahari-hatshepsut",
+      "name": {
+        "ar": "الدير البحري – معبد حتشبسوت",
+        "en": "Deir al-Bahari – Hatshepsut Temple"
+      },
+      "category": "mortuary_temple",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_archaeological_site_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "Official site record. Current ticket, hours, access conditions, and any restoration restrictions require rechecking."
+    },
+    {
+      "id": "medinet-habu",
+      "name": {
+        "ar": "مدينة هابو – معبد رمسيس الثالث",
+        "en": "Medinet Habu – Temple of Ramesses III"
+      },
+      "category": "mortuary_temple",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_monument_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/monuments/the-temple-of-medinet-habu/",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "Official page describes the temple and surrounding complex. Confirm current visitor access and ticketing separately."
+    },
+    {
+      "id": "ramesseum",
+      "name": {
+        "ar": "الرامسيوم – معبد رمسيس الثاني",
+        "en": "Ramesseum – Temple of Ramesses II"
+      },
+      "category": "mortuary_temple",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_monument_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/monuments/the-ramesseum-the-temple-of-ramses-ii/",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "Official page documents the temple and its reliefs. Do not infer current access from the historical description."
+    },
+    {
+      "id": "colossi-of-memnon",
+      "name": {
+        "ar": "تمثالا ممنون",
+        "en": "Colossi of Memnon"
+      },
+      "category": "monument",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_ministry_restoration_news",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/news/new-archaeological-discoveries-in-the-project-to-restore-the-colossi-of-memnon-and-the-temple-of-king-amenhotep-iii",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "Official restoration/discovery news identifies the Colossi and Amenhotep III mortuary temple area. Confirm boundaries, access, and works before routing visitors."
+    },
+    {
+      "id": "deir-el-medina",
+      "name": {
+        "ar": "دير المدينة",
+        "en": "Deir el-Medina"
+      },
+      "category": "archaeological_village_and_tombs",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "official_world_heritage_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The Ministry identifies the town and tombs of royal-tomb workers as part of Ancient Thebes. Individual tomb access and ticket bundles require separate records."
+    },
+    {
+      "id": "dendera-temple",
+      "name": {
+        "ar": "معبد دندرة",
+        "en": "Temple of Dendera"
+      },
+      "category": "temple",
+      "zone": "north_excursion",
+      "coverage": "extended",
+      "evidenceType": "official_monument_page",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/monuments/temple-of-dendera",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "Located in Qena Governorate, north of Luxor; present it as an extended day trip, not as a central Luxor stop."
+    },
+    {
+      "id": "esna-temple",
+      "name": {
+        "ar": "معبد إسنا",
+        "en": "Esna Temple"
+      },
+      "category": "temple",
+      "zone": "south_excursion",
+      "coverage": "extended",
+      "evidenceType": "official_ministry_restoration_announcement",
+      "sourceName": "Egyptian Ministry of Tourism and Antiquities",
+      "sourceUrl": "https://egymonuments.gov.eg/en/news/restoration-works-on-the-ceiling-of-esna-temple",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "The official announcement confirms the temple and restoration work. Confirm the current public entrance, access route, opening, and ticket before suggesting a visit."
+    },
+    {
+      "id": "khokha-rabuya-samut-tombs",
+      "name": {
+        "ar": "مقبرتا ربويا وساموت – الخوخة",
+        "en": "Rabuya and Samut Tombs – Khokha"
+      },
+      "category": "private_tombs",
+      "zone": "west_bank",
+      "coverage": "core",
+      "evidenceType": "reputable_news_report_of_official_opening",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/africa/egypt-unveils-two-restored-new-kingdom-tombs-luxor-2026-05-14/",
+      "sourceCheckedAt": "2026-11-29",
+      "factStatus": "SOURCE_CONFIRMED",
+      "accessStatus": "NOT_VERIFIED",
+      "notes": "Reuters reported their restoration and inauguration on 14 May 2026. The opening announcement is not a guarantee of access today; recheck with the Ministry before publishing availability."
+    }
+  ],
+  "discoveryCandidates": [
+    {
+      "id": "luxor-nile-corniche",
+      "name": {
+        "ar": "كورنيش النيل بالأقصر",
+        "en": "Luxor Nile Corniche"
+      },
+      "category": "public_rest_space",
+      "zone": "east_bank",
+      "coverage": "core",
+      "sourceType": "local_business_discovery",
+      "sourceName": "Local business/place search",
+      "sourceUrl": null,
+      "verificationStatus": "DISCOVERY_ONLY",
+      "accessStatus": "UNVERIFIED",
+      "requiredChecks": [
+        "public-access-boundaries",
+        "seating-and-shade",
+        "accessible-paths",
+        "lighting-at-night",
+        "toilets-nearby",
+        "maintenance",
+        "safety"
+      ]
+    },
+    {
+      "id": "luxor-temple-square",
+      "name": {
+        "ar": "ساحة معبد الأقصر",
+        "en": "Luxor Temple Square"
+      },
+      "category": "public_rest_space",
+      "zone": "east_bank",
+      "coverage": "core",
+      "sourceType": "local_business_discovery",
+      "sourceName": "Local business/place search",
+      "sourceUrl": null,
+      "verificationStatus": "DISCOVERY_ONLY",
+      "accessStatus": "UNVERIFIED",
+      "requiredChecks": [
+        "public-access-and-free-entry",
+        "seating",
+        "shade",
+        "opening-restrictions",
+        "toilets-nearby",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "east-bank-public-ferry-landing",
+      "name": {
+        "ar": "مرسى العبّارة العامة – البر الشرقي",
+        "en": "East Bank Public Ferry Landing"
+      },
+      "category": "public_transport_node",
+      "zone": "east_bank",
+      "coverage": "core",
+      "sourceType": "local_business_discovery",
+      "sourceName": "Local business/place search",
+      "sourceUrl": null,
+      "verificationStatus": "DISCOVERY_ONLY",
+      "accessStatus": "UNVERIFIED",
+      "requiredChecks": [
+        "official-operator",
+        "published-fare-by-passenger-category",
+        "operating-hours",
+        "frequency",
+        "boarding-safety",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "west-bank-public-ferry-landing",
+      "name": {
+        "ar": "مرسى العبّارة العامة – البر الغربي",
+        "en": "West Bank Public Ferry Landing"
+      },
+      "category": "public_transport_node",
+      "zone": "west_bank",
+      "coverage": "core",
+      "sourceType": "local_business_discovery",
+      "sourceName": "Local business/place search",
+      "sourceUrl": null,
+      "verificationStatus": "DISCOVERY_ONLY",
+      "accessStatus": "UNVERIFIED",
+      "requiredChecks": [
+        "official-operator",
+        "published-fare-by-passenger-category",
+        "operating-hours",
+        "frequency",
+        "boarding-safety",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "host-house-garden",
+      "name": {
+        "ar": "حديقة الهوست هاوس",
+        "en": "Host House Garden"
+      },
+      "category": "commercial_rest_stop",
+      "zone": "east_bank_karnak",
+      "coverage": "core",
+      "sourceType": "local_business_discovery",
+      "sourceName": "Local business/place search",
+      "sourceUrl": null,
+      "verificationStatus": "DISCOVERY_ONLY",
+      "accessStatus": "UNVERIFIED",
+      "requiredChecks": [
+        "business-identity",
+        "current-opening-hours",
+        "entry-or-consumption-policy",
+        "menu-and-price-date",
+        "seating",
+        "toilet-availability",
+        "step-free-access"
+      ]
+    }
+  ]
+}
