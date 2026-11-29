@@ -58,6 +58,21 @@ for (const route of routes) {
   });
 }
 
+test('official ticket data includes the two Luxor museums and Mut Temple', async ({ page }) => {
+  await page.goto('/price-check', { waitUntil: 'networkidle' });
+  await expect(page.getByRole('heading', { name: /متحف الأقصر/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /متحف التحنيط/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /معبد موت بالكرنك/i })).toBeVisible();
+  await expect(page.getByText(/آخر مراجعة: 2026-11-30/).first()).toBeVisible();
+});
+
+test('explore exposes the expanded 39-record bilingual archaeological registry', async ({ page }) => {
+  await page.goto('/experiences', { waitUntil: 'networkidle' });
+  await expect(page.getByText(/39 سجلًا موثق المصدر/i)).toBeVisible();
+  await expect(page.getByText(/مقبرة رخ مي رع/i)).toBeVisible();
+  await expect(page.getByText(/معبد مرنبتاح/i)).toBeVisible();
+});
+
 test('visitor services page distinguishes official hotlines from unverified local leads', async ({ page }) => {
   await page.goto('/services', { waitUntil: 'networkidle' });
   await expect(page.getByRole('heading', { name: /المساعدة والراحة أثناء يومك/i })).toBeVisible();
