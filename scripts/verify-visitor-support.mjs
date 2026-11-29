@@ -7,9 +7,17 @@ const ids = new Set();
 const fail = (where, message) => errors.push(`${where}: ${message}`);
 const validDate = (value) => {
   if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
-  const date = new Date(value);
-  return Number.isFinite(date.getTime()) && date.toISOString().slice(0,10) === value && date.getTime() <= Date.now();
+  const [year, month, day] = value.split('-').map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return Number.isFinite(date.getTime()) && date.toISOString().slice(0,10) === value && value <= cairoToday();
 };
+function cairoToday() {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit',
+  }).formatToParts(new Date());
+  const part = (type) => parts.find((item) => item.type === type)?.value;
+  return `${part('year')}-${part('month')}-${part('day')}`;
+}
 const validHttps = (value) => {
   try { return new URL(value).protocol === 'https:'; } catch { return false; }
 };
