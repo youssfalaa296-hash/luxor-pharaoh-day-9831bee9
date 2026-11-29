@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "project": "LUXOR PHARAOH DAY",
+  "languageSupport": [
+    "ar",
+    "en"
+  ],
+  "policy": {
+    "noInventedData": true,
+    "nationalEmergencyContacts": "Official Egyptian tourism information; these are national hotlines, not local provider endorsements.",
+    "localListings": "Third-party place listings are discovery leads only. Names, phone numbers, addresses and opening hours must be confirmed directly before a visitor relies on them.",
+    "neverClaimEmergencyCapabilityFromCategory": true,
+    "neverPublishOpeningHoursWithoutDatedCheck": true
+  },
+  "emergencyContacts": [
+    {
+      "id": "egypt-tourist-police",
+      "name": {
+        "ar": "شرطة السياحة",
+        "en": "Tourist Police"
+      },
+      "number": "126",
+      "country": "Egypt",
+      "sourceName": "Egyptian Tourism Authority — Experience Egypt",
+      "sourceUrl": "https://www.experienceegypt.eg/en/usefulinfo",
+      "sourceCheckedAt": "2026-11-30",
+      "status": "SOURCE_CONFIRMED_NATIONAL_HOTLINE"
+    },
+    {
+      "id": "egypt-ambulance",
+      "name": {
+        "ar": "الإسعاف",
+        "en": "Ambulance"
+      },
+      "number": "123",
+      "country": "Egypt",
+      "sourceName": "Egyptian Tourism Authority — Experience Egypt",
+      "sourceUrl": "https://www.experienceegypt.eg/en/usefulinfo",
+      "sourceCheckedAt": "2026-11-30",
+      "status": "SOURCE_CONFIRMED_NATIONAL_HOTLINE"
+    },
+    {
+      "id": "egypt-fire-services",
+      "name": {
+        "ar": "الحماية المدنية / المطافئ",
+        "en": "Fire Services"
+      },
+      "number": "180",
+      "country": "Egypt",
+      "sourceName": "Egyptian Tourism Authority — Experience Egypt",
+      "sourceUrl": "https://www.experienceegypt.eg/en/usefulinfo",
+      "sourceCheckedAt": "2026-11-30",
+      "status": "SOURCE_CONFIRMED_NATIONAL_HOTLINE"
+    },
+    {
+      "id": "egypt-tourism-information-hotline",
+      "name": {
+        "ar": "الخط الساخن للاستعلامات السياحية",
+        "en": "Tourism Information Hotline"
+      },
+      "number": "19654",
+      "country": "Egypt",
+      "sourceName": "Egyptian Tourism Authority — Experience Egypt",
+      "sourceUrl": "https://www.experienceegypt.eg/en/usefulinfo",
+      "sourceCheckedAt": "2026-11-30",
+      "status": "SOURCE_CONFIRMED_NATIONAL_HOTLINE"
+    }
+  ],
+  "localDiscoveryCandidates": [
+    {
+      "id": "public-ferry-east-bank",
+      "name": {
+        "ar": "مرسى العبّارة العامة – البر الشرقي",
+        "en": "Public Ferry – East Bank"
+      },
+      "category": "public_transport",
+      "address": "PJ5V+8J9, Luxor City, Luxor, Luxor Governorate, Egypt",
+      "phone": null,
+      "listingSource": "Local business/place directory search",
+      "listingCheckedAt": "2026-11-30",
+      "verificationStatus": "DISCOVERY_ONLY",
+      "operationalStatus": "NOT_VERIFIED",
+      "requiredChecks": [
+        "confirm-public-ferry-vs-private-boat",
+        "confirm-current-pier",
+        "confirm-current-fare-and-passenger-categories",
+        "confirm-service-hours-and-frequency",
+        "confirm-accessibility-and-safe-boarding"
+      ]
+    },
+    {
+      "id": "public-ferry-west-bank",
+      "name": {
+        "ar": "مرسى العبّارة العامة – البر الغربي",
+        "en": "Public Ferry – West Bank"
+      },
+      "category": "public_transport",
+      "address": "PJ3P+X7, Al Bairat, Al Qarna, Luxor Governorate, Egypt",
+      "phone": null,
+      "listingSource": "Local business/place directory search",
+      "listingCheckedAt": "2026-11-30",
+      "verificationStatus": "DISCOVERY_ONLY",
+      "operationalStatus": "NOT_VERIFIED",
+      "requiredChecks": [
+        "confirm-public-ferry-vs-private-boat",
+        "confirm-current-pier",
+        "confirm-current-fare-and-passenger-categories",
+        "confirm-service-hours-and-frequency",
+        "confirm-accessibility-and-safe-boarding"
+      ]
+    },
+    {
+      "id": "karnak-visitor-center",
+      "name": {
+        "ar": "مركز زوار الكرنك",
+        "en": "Karnak Temple Visitor Center"
+      },
+      "category": "visitor_facility",
+      "address": "Karnak, Luxor, Luxor Governorate, Egypt",
+      "phone": null,
+      "listingSource": "Local business/place directory search",
+      "listingCheckedAt": "2026-11-30",
+      "verificationStatus": "DISCOVERY_ONLY",
+      "operationalStatus": "NOT_VERIFIED",
+      "requiredChecks": [
+        "confirm-official-facility-identity",
+        "confirm-public-entry",
+        "confirm-restrooms-and-seating",
+        "confirm-shade-and-water",
+        "confirm-accessibility",
+        "confirm-current-opening-hours"
+      ]
+    },
+    {
+      "id": "el-karnak-international-hospital",
+      "name": {
+        "ar": "مستشفى الكرنك الدولي",
+        "en": "El Karnak International Hospital"
+      },
+      "category": "hospital",
+      "address": "Kornish Al Nile, Karnak, Luxor Governorate, Egypt",
+      "phone": "+20 95 2372025",
+      "listingSource": "Local business/place directory search",
+      "listingCheckedAt": "2026-11-30",
+      "verificationStatus": "DISCOVERY_ONLY",
+      "operationalStatus": "NOT_VERIFIED",
+      "requiredChecks": [
+        "confirm-current-name-and-operator-with-EHA",
+        "confirm-emergency-department-status",
+        "confirm-phone-number",
+        "confirm-24-hour-emergency-availability",
+        "confirm-location-pin-and-entrance"
+      ]
+    },
+    {
+      "id": "luxor-international-medical-complex",
+      "name": {
+        "ar": "مجمع الأقصر الطبي الدولي",
+        "en": "Luxor International Medical Complex"
+      },
+      "category": "hospital",
+      "address": "Television Street, Gazirat Al Awameyah, Luxor Governorate, Egypt",
+      "phone": "+20 95 2277194",
+      "listingSource": "Local business/place directory search",
+      "listingCheckedAt": "2026-11-30",
+      "verificationStatus": "DISCOVERY_ONLY",
+      "operationalStatus": "NOT_VERIFIED",
+      "requiredChecks": [
+        "confirm-current-official-name-and-EHA-operator",
+        "confirm-emergency-department-status",
+        "confirm-phone-number",
+        "confirm-24-hour-emergency-availability",
+        "confirm-location-pin-and-entrance"
+      ]
+    },
+    {
+      "id": "eladly-pharmacy",
+      "name": {
+        "ar": "صيدلية الدكتور العادلي",
+        "en": "Eladly Pharmacy"
+      },
+      "category": "pharmacy",
+      "address": "El-Madina El-Monawwara, Gazirat Al Awameyah, Luxor Governorate, Egypt",
+      "phone": "+20 10 05590065",
+      "listingSource": "Local business/place directory search",
+      "listingCheckedAt": "2026-11-30",
+      "verificationStatus": "DISCOVERY_ONLY",
+      "operationalStatus": "NOT_VERIFIED",
+      "requiredChecks": [
+        "confirm-branch-and-address",
+        "confirm-phone-number",
+        "confirm-current-opening-hours",
+        "confirm-accessible-entry"
+      ]
+    },
+    {
+      "id": "el-ezaby-pharmacy-television",
+      "name": {
+        "ar": "صيدلية العزبي – شارع التليفزيون",
+        "en": "El Ezaby Pharmacy – Television Street"
+      },
+      "category": "pharmacy",
+      "address": "Television Street, Luxor Governorate, Egypt",
+      "phone": "+20 2 35317347",
+      "listingSource": "Local business/place directory search",
+      "listingCheckedAt": "2026-11-30",
+      "verificationStatus": "DISCOVERY_ONLY",
+      "operationalStatus": "NOT_VERIFIED",
+      "requiredChecks": [
+        "confirm-branch-and-address",
+        "confirm-phone-number",
+        "confirm-current-opening-hours",
+        "confirm-accessible-entry"
+      ]
+    },
+    {
+      "id": "delmar-attallah-pharmacy",
+      "name": {
+        "ar": "صيدليات دلمار وعطالله",
+        "en": "Delmar & Attallah Pharmacies"
+      },
+      "category": "pharmacy",
+      "address": "Luxor City, Luxor Governorate, Egypt",
+      "phone": "+20 10 02199551",
+      "listingSource": "Local business/place directory search",
+      "listingCheckedAt": "2026-11-30",
+      "verificationStatus": "DISCOVERY_ONLY",
+      "operationalStatus": "NOT_VERIFIED",
+      "requiredChecks": [
+        "identify-exact-branch-and-map-pin",
+        "confirm-phone-number",
+        "confirm-current-opening-hours",
+        "confirm-accessible-entry"
+      ]
+    },
+    {
+      "id": "west-bank-pharmacy-al-bairat",
+      "name": {
+        "ar": "صيدلية بمنطقة البعيرات – طريق القرنة",
+        "en": "Al Bairat Pharmacy – Al Qarna Road"
+      },
+      "category": "pharmacy",
+      "address": "Al Qarna Road, Al Bairat, Al Qarna, Luxor Governorate, Egypt",
+      "phone": "011 11871871",
+      "listingSource": "Local business/place directory search",
+      "listingCheckedAt": "2026-11-30",
+      "verificationStatus": "DISCOVERY_ONLY",
+      "operationalStatus": "NOT_VERIFIED",
+      "requiredChecks": [
+        "confirm-business-name",
+        "confirm-branch-and-address",
+        "confirm-phone-number",
+        "confirm-current-opening-hours",
+        "confirm-accessible-entry"
+      ]
+    }
+  ],
+  "transportReferences": [
+    {
+      "id": "luxor-public-ferry-guide-reference",
+      "mode": "public_nile_ferry",
+      "sourceName": "Egyptian Tourism Authority — Experience Egypt Luxor guide",
+      "sourceUrl": "https://www.experienceegypt.eg/files/Luxor-Eng.pdf",
+      "sourcePublishedAt": "2023-11-30",
+      "sourceCheckedAt": "2026-11-30",
+      "status": "HISTORICAL_REFERENCE_ONLY",
+      "note": "The guide describes a public ferry between the landing in front of Luxor Temple and the West Bank and states historical operating hours of 06:00–23:00. Do not display these hours, fare, frequency, or current pier as live facts without fresh confirmation."
+    },
+    {
+      "id": "luxor-river-crossings-overview",
+      "mode": "local_ferry_and_felucca",
+      "sourceName": "Egyptian Tourism Authority — Experience Egypt visitor information",
+      "sourceUrl": "https://www.experienceegypt.eg/en/usefulinfo",
+      "sourceCheckedAt": "2026-11-30",
+      "status": "GENERAL_TRANSPORT_CONTEXT",
+      "note": "The official visitor guide says local ferries are available at various Nile crossing points; it does not provide a current Luxor timetable or fare."
+    }
+  ]
+}
